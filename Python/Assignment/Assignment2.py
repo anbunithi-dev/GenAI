@@ -9,7 +9,7 @@ str1 = "Hi, I am Anbunithi. I have 12 years of experience in IT and currently wo
 
 
 def findSumAndMultiple(num):
-    '''This function gets user input and sum of the value and multiple the values'''
+    '''This function takes a number and returns the sum and multiple of all values from 1 to num.'''
     sum_value = 0
     multiplication_value=1
     for value in range(1,num+1):
