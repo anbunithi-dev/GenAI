@@ -4,11 +4,13 @@ def splitIntoWords(sentence):
     return sentence.split(' ')
 
 
-str1 = "Hi, I am Anbunithi. I have 12 years of experience in IT and currently work in infrastructure testing."
-print("Sentence split by Space : ",splitIntoWords(str1))
 
 str2 = input("Tell about yourself:")
 print("Sentence split by Space : ",splitIntoWords(str2))
+
+str1 = "Hi, I am Anbunithi. I have 12 years of experience in IT and currently work in Cloud infrastructure testing."
+print("Sentence split by Space : ",splitIntoWords(str1))
+
 
 
 def findSumAndMultiple(num):
